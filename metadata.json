@@ -1,0 +1,6 @@
+{
+  "name": "Atelier Learn",
+  "description": "Transform any topic or data source into five interactive learning experiences: Coaching, Tutoring, Experiential Simulation, Game-Based Learning, and ELI5 Narrative Adventures.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
